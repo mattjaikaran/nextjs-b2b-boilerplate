@@ -92,3 +92,7 @@ committing.
 Skills live in `.claude/skills/<name>/SKILL.md` with `name` and `description` frontmatter so
 only the description loads until the skill is used. `react-doctor` is symlinked from the
 package that ships it; run it with `bun run doctor`.
+
+## Commit hooks
+
+Run once per clone: `git config core.hooksPath scripts/hooks` (blocks bad commit subjects; tests: `python3 scripts/test_commit_subject_check.py`).
